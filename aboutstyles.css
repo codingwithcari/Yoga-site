@@ -1,0 +1,197 @@
+:root {
+    --brisk-blue: #17253f;
+    --intensity-indigo: #2343bd;
+    --aqua-pulse: #91B9D2;
+    --lime-lift: #DEF479;
+    --endurance-white: #FCFCFC;
+    --text-color: #00231C;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--endurance-white);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+}   
+header {
+    background-color: var(--brisk-blue);
+    color: var(--endurance-white);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    width: 150px;
+    max-width: 150px;
+    height: auto;
+}
+.logo img {
+    width: 80px;
+    height: auto;
+}
+/* --Navigation-- */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: var(--endurance-white);
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: var(--lime-lift);
+}
+/* }   -- Values-- */
+.values {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 20px;
+}
+.values img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+/* --Hours Of Operation-- */
+.hours-of-operation {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 20px;
+}
+.hours-of-operation img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+/* --Contact Form-- */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+.contact-form input, .contact-form textarea {
+    padding: 10px;
+    border: 1px solid var(--text-color);
+    border-radius: 5px;
+}
+.contact-form button {
+    background-color: var(--lime-lift);
+    color: var(--text-color);
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    width: auto;
+    align-self: flex-start;
+    padding: 10px 30px;
+}
+.contact-form button:hover {
+    background-color: var(--intensity-indigo);
+}
+/*-- Footer --*/
+footer {
+    background-color: var(--aqua-pulse);
+    color: var(--text-color);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+/* -- Newsletter -- */
+.newsletter {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.newsletter input {
+    padding: 8px 12px;
+    border: 1px solid var(--text-color);
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.newsletter button {
+    background-color: var(--lime-lift);
+    color: var(--text-color);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+/* -- Footer Navigation -- */
+.footer-nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-nav ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.footer-nav ul li a:hover {
+    color: var(--brisk-blue);
+}
+/* -- Social Icons -- */
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.icon.circle {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: var(--brisk-blue);
+}
+.icon.circle:hover {
+    background-color: var(--intensity-indigo);
+    cursor: pointer;
+}
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.studio-name {
+    color: var(--endurance-white);
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.divider {
+    color: var(--endurance-white);
+    font-size: 18px;
+}
+
+.page-name {
+    color: var(--endurance-white);
+    font-size: 16px;
+}
+.page-name:hover {
+    color: var(--lime-lift);
+    cursor: pointer;
+}
